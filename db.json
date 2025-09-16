@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "nome": "Notebook",
+      "preco": 3500,
+      "ativo": true,
+      "data_criacao": "2025-01-01",
+      "data_atualizacao": "2025-01-10"
+    },
+    {
+      "id": "b3c4",
+      "nome": "Console Retro 5000",
+      "preco": 1200.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "d5e6",
+      "nome": "Mouse Wireless Pro",
+      "preco": 299.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "f7g8",
+      "nome": "Teclado Mecânico Red",
+      "preco": 199.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "h9i0",
+      "nome": "Headset Gaming HyperX",
+      "preco": 599.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "j1k2",
+      "nome": "Smartphone Galaxy S25",
+      "preco": 4200,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "l3m4",
+      "nome": "Smartwatch FitTrack",
+      "preco": 249.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "n5o6",
+      "nome": "Câmera 4K ActionCam",
+      "preco": 1599.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "p7q8",
+      "nome": "Fone Bluetooth XYZ",
+      "preco": 149.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "r9s0",
+      "nome": "Impressora Multifuncional HP",
+      "preco": 799,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "t1u2",
+      "nome": "Notebook Dell Inspiron 15",
+      "preco": 3300,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "v3w4",
+      "nome": "Câmera Fotográfica Canon EOS 80D",
+      "preco": 4500,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "x5y6",
+      "nome": "Carregador Solar PowerBank",
+      "preco": 299.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "z7a8",
+      "nome": "Caixa de Som Bluetooth JBL Flip",
+      "preco": 499.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    },
+    {
+      "id": "b9c0",
+      "nome": "Ar Condicionado Portátil LG",
+      "preco": 2199.99,
+      "ativo": true,
+      "data_criacao": "2025-09-16",
+      "data_atualizacao": "2025-09-16"
+    }
+  ]
+}
